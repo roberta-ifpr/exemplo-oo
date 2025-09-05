@@ -82,12 +82,6 @@ public class ListaEncadeada {
 
     }
 
-
-
-
-
-
-
     public void show(){
         No iterator = primeiro;
         System.out.println("Lista");
